@@ -1,0 +1,7 @@
+[project]
+name = "nginx-logrot"
+version = "0.1.0"
+description = "Size-based nginx access log rotation with gzip retention."
+requires-python = ">=3.11"
+authors = [{ name = "Michal Lewandowski" }]
+dependencies = []
