@@ -2,6 +2,8 @@
 
 Size-based rotation for nginx access logs. Files at or above the configured threshold are gzip-compressed, the original log is truncated, and archives beyond the retention count are removed.
 
+Retention is applied per log file after the new archive is written.
+
 Run:
 
 ```sh
